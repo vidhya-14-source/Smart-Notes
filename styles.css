@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+body.dark {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f1f5f9;
+}
+
+body.dark .note {
+  background: rgba(255,255,255,0.08);
+}
+
+body.dark header {
+  background: rgba(0,0,0,0.5);
+}
+
+header {
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.25);
+  backdrop-filter: blur(10px);
+}
+
+header h2 {
+  font-size: 24px;
+}
+
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #ffdd57;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.input-box {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  max-width: 900px;
+  margin-bottom: 10px;
+}
+
+input, select {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+#search {
+  width: 60%;
+  max-width: 600px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+.filter-bar {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.filter-bar button {
+  background: #222;
+  color: white;
+}
+
+/* NOTES */
+.notes {
+  width: 100%;
+  max-width: 1100px;
+  flex: 1;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.note {
+  background: rgba(255,255,255,0.15);
+  padding: 15px;
+  border-radius: 15px;
+  position: relative;
+  backdrop-filter: blur(10px);
+}
+
+.note h3 {
+  font-size: 20px;
+}
+
+.note p {
+  margin: 8px 0;
+  font-size: 17px;
+}
+
+small {
+  opacity: 0.8;
+  font-size: 14px;
+}
+
+.pin {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+#toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: black;
+  padding: 10px 15px;
+  border-radius: 10px;
+  display: none;
+  font-size: 16px;
+}
